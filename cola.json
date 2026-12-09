@@ -1,0 +1,275 @@
+{
+ "nota": "Cola de publicación de Cerebro y evidencia. Se publica un reel por día, en orden de número. 'publicado' indica la fecha en cada red.",
+ "reels": [
+  {
+   "numero": 11,
+   "tema": "Salud cerebral",
+   "titulo": "Prevención en América Latina",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/011.mp4",
+   "copy": "¿Es posible que un cambio sostenido de hábitos proteja el cerebro de quienes ya tienen riesgo de demencia? El ensayo LatAm-FINGERS, publicado en The Lancet en 2026, siguió durante dos años a 1.065 personas de 60 a 77 años en once países de América Latina, entre ellos la Argentina.\n\nQuienes recibieron un programa estructurado de ejercicio, alimentación, estimulación cognitiva, vida social y control cardiovascular mejoraron su rendimiento cognitivo global 0,31 desvíos estándar por año, mientras que quienes recibieron consejos generales mejoraron 0,20. La diferencia es modesta, pero se obtuvo con una intervención adaptada a nuestra cultura y a nuestros sistemas de salud.\n\nEs decir, la prevención del deterioro cognitivo no sería un privilegio de los países ricos.\n\nFuente: Crivelli L, et al. The Lancet, 2026; 408: 417-429. doi.org/10.1016/S0140-6736(26)01278-X\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #saludcerebral #cerebro #evidenciacientifica #divulgacioncientifica",
+   "x": "Un ensayo en once países de América Latina, con 1.065 personas en riesgo de demencia, mostró que un programa estructurado de hábitos mejoró la cognición más que el consejo habitual (0,31 frente a 0,20 DE por año). The Lancet, 2026. doi.org/10.1016/S0140-6736(26)01278-X",
+   "publicado": {}
+  },
+  {
+   "numero": 12,
+   "tema": "Envejecimiento exitoso",
+   "titulo": "Los superancianos de Vallecas",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/012.mp4",
+   "copy": "¿Es posible que algunos cerebros resistan el paso del tiempo mejor que otros? El Proyecto Vallecas, en Madrid, identificó a 64 personas de alrededor de 80 años cuya memoria era comparable a la de alguien de 50 a 56, y las comparó con 55 adultos mayores típicos de la misma edad.\n\nLos llamados superancianos conservaban más sustancia gris en el lóbulo temporal medial y su atrofia avanzó con mayor lentitud. Entre 89 variables de estilo de vida y de salud, las que mejor los distinguían eran una mayor velocidad de movimiento y una mejor salud mental, aunque se trata de una asociación y no de una relación causal demostrada.\n\nEs decir, envejecer no implicaría de manera inevitable perder la memoria.\n\nFuente: Garo-Pascual M, et al. The Lancet Healthy Longevity, 2023; 4: e374-e385. doi.org/10.1016/S2666-7568(23)00079-X\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #saludcerebral #cerebro #evidenciacientifica #divulgacioncientifica",
+   "x": "Hay octogenarios con la memoria de alguien treinta años menor. En la cohorte de Vallecas conservaban más sustancia gris temporal medial y se distinguían por su velocidad de movimiento y su salud mental. Lancet Healthy Longev, 2023. doi.org/10.1016/S2666-7568(23)00079-X",
+   "publicado": {}
+  },
+  {
+   "numero": 13,
+   "tema": "Alzheimer",
+   "titulo": "Lecanemab en Alzheimer inicial",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/013.mp4",
+   "copy": "¿Es posible que remover el amiloide del cerebro modifique el curso de la enfermedad de Alzheimer? El ensayo Clarity AD, publicado en The New England Journal of Medicine, asignó a 1.795 personas con Alzheimer inicial a recibir lecanemab o placebo durante 18 meses.\n\nEl deterioro en la escala CDR-SB fue de 1,21 puntos con el anticuerpo y de 1,66 con placebo, lo que equivale a un 27 % menos de empeoramiento. El beneficio es moderado y tiene costos, dado que el 26,4 % presentó reacciones a la infusión y el 12,6 % mostró edema cerebral en las imágenes, de modo que la indicación requiere una selección y un seguimiento médico cuidadosos.\n\nEs decir, no estamos ante una cura, aunque sí ante la confirmación de que la enfermedad puede ser modificada.\n\nFuente: van Dyck CH, et al. N Engl J Med, 2023; 388: 9-21. doi.org/10.1056/NEJMoa2212948\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #alzheimer #cerebro #evidenciacientifica #divulgacioncientifica",
+   "x": "Lecanemab redujo un 27 % el deterioro clínico en Alzheimer inicial a 18 meses (1,21 frente a 1,66 puntos de CDR-SB), con edema cerebral en imágenes en el 12,6 % de los tratados. No es una cura, pero la enfermedad puede modificarse. NEJM, 2023. doi.org/10.1056/NEJMoa2212948",
+   "publicado": {}
+  },
+  {
+   "numero": 14,
+   "tema": "Neurología cognitiva",
+   "titulo": "El hipocampo de los taxistas",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/014.mp4",
+   "copy": "¿Es posible que el cerebro adulto modifique su estructura según el uso que le damos? Eleanor Maguire y su equipo, del University College London, estudiaron con resonancia magnética a taxistas de Londres, que para obtener su licencia deben memorizar el plano de la ciudad.\n\nLos conductores tenían el hipocampo posterior más grande que las personas del grupo de control, y ese volumen era mayor cuantos más años de oficio acumulaban. En 2011 el mismo grupo siguió durante cuatro años a aspirantes a taxistas y observó el aumento de sustancia gris solo en quienes lograron aprobar el examen, lo cual refuerza la idea de que es el aprendizaje el que produce el cambio.\n\nEs decir, el cerebro adulto sano conservaría la capacidad de cambiar ante las exigencias del ambiente.\n\nFuente: Maguire EA, et al. PNAS, 2000; 97: 4398-4403. doi.org/10.1073/pnas.070039597\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #neuroplasticidad #cerebro #evidenciacientifica #divulgacioncientifica",
+   "x": "Los taxistas de Londres, que memorizan el plano de la ciudad, tenían el hipocampo posterior más grande que el grupo de control, y más cuanto mayor era su antigüedad. El cerebro adulto cambia con el uso. PNAS, 2000. doi.org/10.1073/pnas.070039597",
+   "publicado": {}
+  },
+  {
+   "numero": 15,
+   "tema": "Memoria",
+   "titulo": "El paciente H.M.",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/015.mp4",
+   "copy": "¿Es posible que la memoria dependa de una región precisa del cerebro? En 1953 el neurocirujano William Scoville extirpó ambos hipocampos a un joven con epilepsia grave, a quien la literatura conoció durante décadas como H.M.\n\nLas crisis mejoraron, pero el paciente ya no pudo formar recuerdos nuevos, aun cuando su inteligencia y sus recuerdos más antiguos seguían en buena medida conservados. La psicóloga Brenda Milner estudió diez casos operados y mostró que el déficit aparecía cuando la resección alcanzaba el hipocampo en ambos lados.\n\nEs decir, recordar no sería una función difusa de todo el cerebro, sino que tendría una arquitectura propia, y con ese trabajo de 1957 nació la neurociencia moderna de la memoria.\n\nFuente: Scoville WB, Milner B. J Neurol Neurosurg Psychiatry, 1957; 20: 11-21. doi.org/10.1136/jnnp.20.1.11\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #memoria #cerebro #evidenciacientifica #divulgacioncientifica",
+   "x": "En 1953 a un joven con epilepsia le extirparon ambos hipocampos. Las crisis mejoraron, pero ya no pudo formar recuerdos nuevos. El caso H.M. mostró que la memoria tiene una arquitectura propia. Scoville y Milner, 1957. doi.org/10.1136/jnnp.20.1.11",
+   "publicado": {}
+  },
+  {
+   "numero": 16,
+   "tema": "Tiempo y conducta",
+   "titulo": "El recuerdo del dolor",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/016.mp4",
+   "copy": "¿Es posible que la memoria de una experiencia ignore su duración? Donald Redelmeier, de la Universidad de Toronto, y Daniel Kahneman registraron en tiempo real el dolor de 154 pacientes durante una colonoscopía y de 133 durante una litotricia, y luego les pidieron que evaluaran el malestar total.\n\nEl recuerdo se correlacionó con el momento de mayor intensidad y con los últimos tres minutos del procedimiento, mientras que los estudios más largos no fueron recordados como peores. La duración, que es lo que mediría un reloj, casi no pesó en el juicio retrospectivo.\n\nEs decir, quien vive la experiencia y quien la recuerda no siempre coinciden, lo cual tiene consecuencias para la manera en que decidimos repetir o evitar un tratamiento.\n\nFuente: Redelmeier DA, Kahneman D. Pain, 1996; 66: 3-8. doi.org/10.1016/0304-3959(96)02994-6\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #memoria #cerebro #evidenciacientifica #divulgacioncientifica",
+   "x": "En 287 pacientes, el recuerdo del dolor de un procedimiento dependió de su pico y de sus últimos minutos, y no de cuánto duró. El tiempo vivido y el tiempo recordado son relojes distintos. Redelmeier y Kahneman, Pain, 1996. doi.org/10.1016/0304-3959(96)02994-6",
+   "publicado": {}
+  },
+  {
+   "numero": 17,
+   "tema": "Cronobiología y sueño",
+   "titulo": "El sueño y la limpieza cerebral",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/017.mp4",
+   "copy": "¿Es posible que el sueño cumpla una función de limpieza para el cerebro? Maiken Nedergaard y su equipo, de la Universidad de Rochester, observaron en ratones que durante el sueño el espacio entre las células cerebrales aumentaba un 60 %, lo cual facilitaba la circulación del líquido cefalorraquídeo y aceleraba la eliminación de beta amiloide.\n\nSe trata de un estudio en animales y el debate sigue abierto, puesto que en 2024 un trabajo publicado en Nature Neuroscience obtuvo resultados opuestos, mientras que otros grupos, incluso con datos en humanos, respaldaron el hallazgo original.\n\nEs decir, dormir sería un proceso activo de mantenimiento y no una simple pausa, aunque la ciencia todavía discute sus mecanismos.\n\nFuente: Xie L, et al. Science, 2013; 342: 373-377. doi.org/10.1126/science.1241224\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #sueño #cerebro #evidenciacientifica #divulgacioncientifica",
+   "x": "En ratones, el espacio entre las células cerebrales aumentó un 60 % durante el sueño y se aceleró la eliminación de beta amiloide. El hallazgo fue discutido en 2024 y el debate sigue abierto. Xie et al., Science, 2013. doi.org/10.1126/science.1241224",
+   "publicado": {}
+  },
+  {
+   "numero": 18,
+   "tema": "Edad biológica",
+   "titulo": "El reloj epigenético",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/018.mp4",
+   "copy": "¿Es posible que la edad de nuestros tejidos pueda leerse en el ADN? Steve Horvath, de la Universidad de California en Los Ángeles, analizó 8.000 muestras de 51 tejidos y tipos celulares sanos y encontró 353 sitios del genoma cuya metilación cambia con los años de un modo tan regular que permite estimar la edad.\n\nLa edad así calculada resultó cercana a cero en las células embrionarias, mientras que las muestras tumorales aparecieron marcadamente envejecidas. A partir de ese trabajo se desarrollaron los relojes epigenéticos que hoy se investigan como medida de la edad biológica, aunque su uso clínico individual todavía no está establecido.\n\nEs decir, la edad cronológica y la edad biológica pueden no coincidir en una misma persona.\n\nFuente: Horvath S. Genome Biology, 2013; 14: R115. doi.org/10.1186/gb-2013-14-10-r115\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #edadbiologica #cerebro #evidenciacientifica #divulgacioncientifica",
+   "x": "353 sitios del genoma cambian su metilación con los años de un modo tan regular que permiten estimar la edad de casi cualquier tejido. Así nació el reloj epigenético. Horvath, Genome Biology, 2013. doi.org/10.1186/gb-2013-14-10-r115",
+   "publicado": {}
+  },
+  {
+   "numero": 19,
+   "tema": "Neuropsiquiatría",
+   "titulo": "La palabra y el fármaco",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/019.mp4",
+   "copy": "¿Es posible que la psicoterapia cambie el cerebro del mismo modo que un medicamento? Lewis Baxter y su equipo, de la Universidad de California en Los Ángeles, estudiaron con tomografía por emisión de positrones a pacientes con trastorno obsesivo compulsivo antes y después de recibir fluoxetina o terapia conductual.\n\nEn quienes respondieron al tratamiento, el metabolismo del núcleo caudado derecho disminuyó tanto con el fármaco como con la terapia, y ese cambio no apareció en quienes no mejoraron ni en los controles sanos. Fue un estudio pequeño y pionero, cuya idea central retomaron luego numerosos trabajos de neuroimagen.\n\nEs decir, la división entre lo psicológico y lo biológico resulta menos nítida de lo que solemos suponer.\n\nFuente: Baxter LR, et al. Arch Gen Psychiatry, 1992; 49: 681-689. doi.org/10.1001/archpsyc.1992.01820090009002\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #neuropsiquiatria #cerebro #evidenciacientifica #divulgacioncientifica",
+   "x": "En el trastorno obsesivo compulsivo, la fluoxetina y la terapia conductual redujeron la actividad del mismo núcleo cerebral en quienes mejoraron. La palabra también modifica el cerebro. Baxter et al., 1992. doi.org/10.1001/archpsyc.1992.01820090009002",
+   "publicado": {}
+  },
+  {
+   "numero": 20,
+   "tema": "Salud cerebral",
+   "titulo": "Ejercicio e hipocampo",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/020.mp4",
+   "copy": "¿Es posible que el ejercicio aeróbico revierta la pérdida de volumen cerebral propia de la edad? Kirk Erickson y su equipo, de la Universidad de Pittsburgh, asignaron al azar a 120 adultos mayores a un año de caminata aeróbica o de ejercicios de estiramiento.\n\nEn quienes caminaron, el hipocampo anterior aumentó un 2 %, lo que equivale a revertir entre uno y dos años de pérdida, y esa ganancia se acompañó de una mejor memoria espacial. Los metaanálisis posteriores muestran resultados mixtos sobre el volumen, de modo que el efecto estructural debe considerarse probable y no definitivo.\n\nEs decir, el cerebro envejecido conservaría una plasticidad que el movimiento puede estimular.\n\nFuente: Erickson KI, et al. PNAS, 2011; 108: 3017-3022. doi.org/10.1073/pnas.1015950108\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #saludcerebral",
+   "x": "En un ensayo con 120 adultos mayores, un año de caminata aeróbica aumentó un 2 % el volumen del hipocampo anterior y mejoró la memoria espacial. Los estudios posteriores son mixtos. Erickson et al., PNAS, 2011. doi.org/10.1073/pnas.1015950108",
+   "publicado": {}
+  },
+  {
+   "numero": 21,
+   "tema": "Envejecimiento exitoso",
+   "titulo": "El estudio de las monjas",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/021.mp4",
+   "copy": "¿Es posible que la riqueza del lenguaje en la juventud se relacione con la salud cognitiva seis décadas después? David Snowdon y su equipo, de la Universidad de Kentucky, analizaron las autobiografías que 93 religiosas habían escrito a los 22 años, en promedio, al ingresar al convento.\n\nQuienes habían escrito con menor densidad de ideas rindieron peor en las pruebas cognitivas unos 58 años más tarde. Entre las 14 hermanas que fallecieron, el Alzheimer se confirmó por autopsia en todas las de baja densidad de ideas y en ninguna de las de alta, aunque se trata de muy pocos casos y de una asociación que no prueba causalidad.\n\nEs decir, lo que el cerebro construye temprano podría acompañarlo hasta el final de la vida, lo cual coincide con la noción de reserva cognitiva.\n\nFuente: Snowdon DA, et al. JAMA, 1996; 275: 528-532. pubmed.ncbi.nlm.nih.gov/8606473\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #envejecimiento",
+   "x": "Las autobiografías que 93 religiosas escribieron a los 22 años se asociaron con su rendimiento cognitivo 58 años después. Menor densidad de ideas, peor evolución. Snowdon et al., JAMA, 1996. pubmed.ncbi.nlm.nih.gov/8606473",
+   "publicado": {}
+  },
+  {
+   "numero": 22,
+   "tema": "Alzheimer",
+   "titulo": "Veinticinco años antes",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/022.mp4",
+   "copy": "¿Es posible que el Alzheimer avance en silencio mucho antes de dar síntomas? Randall Bateman y su equipo, de la Universidad de Washington en San Luis, estudiaron a 128 personas de familias con Alzheimer hereditario, en las cuales la edad de inicio puede estimarse a partir de la edad en que enfermó el progenitor.\n\nEl amiloide del líquido cefalorraquídeo comenzaba a descender unos 25 años antes del inicio esperado, los depósitos cerebrales de amiloide y el aumento de tau aparecían unos 15 años antes, y la memoria episódica fallaba alrededor de 10 años antes. Los datos provienen de la forma hereditaria, que es infrecuente, por lo cual su traslado al Alzheimer habitual requiere cautela.\n\nEs decir, existiría una larga ventana previa en la que la prevención y el tratamiento podrían actuar.\n\nFuente: Bateman RJ, et al. N Engl J Med, 2012; 367: 795-804. doi.org/10.1056/NEJMoa1202753\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #alzheimer",
+   "x": "En el Alzheimer hereditario, los primeros cambios biológicos se detectaron unos 25 años antes de los síntomas, y la memoria comenzó a fallar 10 años antes. La enfermedad tiene una larga etapa silenciosa. Bateman et al., NEJM, 2012. doi.org/10.1056/NEJMoa1202753",
+   "publicado": {}
+  },
+  {
+   "numero": 23,
+   "tema": "Neurología cognitiva",
+   "titulo": "El regreso de Phineas Gage",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/023.mp4",
+   "copy": "¿Es posible que la personalidad y el juicio dependan de una región del cerebro? En 1848 una barra de hierro atravesó el cráneo del obrero Phineas Gage, quien sobrevivió al accidente pero mostró desde entonces un cambio profundo en su conducta.\n\nCasi 150 años después, Hanna Damasio y su equipo, de la Universidad de Iowa, midieron el cráneo y reconstruyeron con neuroimagen la trayectoria más probable de la barra. La lesión habría comprometido la corteza prefrontal de ambos hemisferios, en un patrón que coincide con el de pacientes actuales con fallas en la toma de decisiones y en el procesamiento de las emociones. Una reconstrucción posterior, de 2012, ubicó el daño cortical sobre todo en el lóbulo frontal izquierdo y destacó la interrupción de sus conexiones con el resto del cerebro.\n\nEs decir, decidir bien no dependería solo de la razón, sino también de la emoción que la orienta.\n\nFuente: Damasio H, et al. Science, 1994; 264: 1102-1105. doi.org/10.1126/science.8178168\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #neurologia",
+   "x": "En 1848 una barra de hierro atravesó el cráneo de Phineas Gage. La reconstrucción con neuroimagen ubicó la lesión en la corteza prefrontal, sede del juicio y de la regulación emocional. Damasio et al., Science, 1994. doi.org/10.1126/science.8178168",
+   "publicado": {}
+  },
+  {
+   "numero": 24,
+   "tema": "Memoria",
+   "titulo": "Un aroma durante el sueño",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/024.mp4",
+   "copy": "¿Es posible que el cerebro repase durante la noche lo que aprendió de día? Björn Rasch, Jan Born y su equipo, de la Universidad de Lübeck, hicieron que voluntarios aprendieran la ubicación de pares de cartas mientras percibían un aroma.\n\nCuando el mismo aroma se presentó luego durante el sueño de ondas lentas, el recuerdo fue mejor a la mañana siguiente, en tanto que no hubo efecto si se lo presentaba durante el sueño REM o durante la vigilia. La resonancia magnética funcional mostró que el olor activaba el hipocampo durante el sueño profundo.\n\nEs decir, la reactivación de los recuerdos durante el sueño profundo contribuiría a consolidarlos, lo cual suma una razón más para cuidar el descanso.\n\nFuente: Rasch B, et al. Science, 2007; 315: 1426-1429. doi.org/10.1126/science.1138581\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #memoria #sueño",
+   "x": "Un aroma asociado al aprendizaje, presentado de nuevo durante el sueño profundo, mejoró el recuerdo a la mañana siguiente. No ocurrió en sueño REM ni en vigilia. Rasch et al., Science, 2007. doi.org/10.1126/science.1138581",
+   "publicado": {}
+  },
+  {
+   "numero": 25,
+   "tema": "Tiempo y conducta",
+   "titulo": "El experimento de Libet",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/025.mp4",
+   "copy": "¿Es posible que una acción voluntaria comience en el cerebro antes de que seamos conscientes de quererla? Benjamin Libet y su equipo, de la Universidad de California en San Francisco, registraron la actividad cerebral de voluntarios que movían la mano cuando lo deseaban, mientras indicaban en un reloj el instante en que sentían la intención.\n\nLa actividad preparatoria, llamada potencial de preparación, comenzaba en promedio unos 350 milisegundos antes de la intención consciente. El estudio incluyó solo cinco personas y su interpretación sigue en discusión, dado que modelos recientes proponen que esa señal reflejaría fluctuaciones espontáneas de la actividad neuronal y no una decisión ya tomada.\n\nEs decir, el experimento no demuestra que el libre albedrío sea una ilusión, aunque sí que la conciencia de decidir llega cuando el proceso ya está en marcha.\n\nFuente: Libet B, et al. Brain, 1983; 106: 623-642. doi.org/10.1093/brain/106.3.623\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #conducta",
+   "x": "En el experimento de Libet, la actividad cerebral preparatoria comenzó unos 350 ms antes de la intención consciente de moverse. Fueron cinco voluntarios y la interpretación sigue en debate. Brain, 1983. doi.org/10.1093/brain/106.3.623",
+   "publicado": {}
+  },
+  {
+   "numero": 26,
+   "tema": "Cronobiología y sueño",
+   "titulo": "La regularidad del sueño",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/026.mp4",
+   "copy": "¿Es posible que la regularidad del sueño prediga la salud mejor que su duración? Daniel Windred y su equipo analizaron más de diez millones de horas de registros de movimiento de 60.977 participantes del Biobanco del Reino Unido, a quienes siguieron durante unos seis años.\n\nQuienes dormían y se despertaban a horarios más regulares tuvieron entre 20 y 48 % menos riesgo de morir por cualquier causa que el quinto de participantes con el sueño más irregular, y la regularidad predijo la mortalidad mejor que la cantidad de horas dormidas. Se trata de un estudio observacional, por lo cual la irregularidad también podría ser una señal de enfermedades o de condiciones de vida adversas.\n\nEs decir, el reloj biológico necesitaría constancia tanto como descanso.\n\nFuente: Windred DP, et al. Sleep, 2024; 47: zsad253. doi.org/10.1093/sleep/zsad253\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #sueño #cronobiologia",
+   "x": "En 60.977 personas, dormir a horarios regulares se asoció con 20 a 48 % menos riesgo de muerte, y predijo la mortalidad mejor que la duración del sueño. Estudio observacional. Windred et al., Sleep, 2024. doi.org/10.1093/sleep/zsad253",
+   "publicado": {}
+  },
+  {
+   "numero": 27,
+   "tema": "Edad biológica",
+   "titulo": "El ritmo del envejecimiento",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/027.mp4",
+   "copy": "¿Es posible que el ritmo al que envejece el organismo anticipe el deterioro del cerebro? Karen Sugden y su equipo, de la Universidad de Duke, compararon distintos relojes epigenéticos medidos en sangre en dos cohortes de adultos mayores.\n\nSolo el más reciente, llamado DunedinPACE, que no estima una edad sino la velocidad del envejecimiento, se asoció de manera consistente con el deterioro cognitivo. En 2.264 participantes de la cohorte de Framingham, un ritmo de envejecimiento más rápido se relacionó con un 27 % más de riesgo de desarrollar demencia. Es una herramienta de investigación y todavía no una prueba de uso clínico individual.\n\nEs decir, el envejecimiento del cuerpo y el del cerebro no serían procesos independientes.\n\nFuente: Sugden K, et al. Neurology, 2022; 99: e1402-e1413. doi.org/10.1212/WNL.0000000000200898\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #edadbiologica",
+   "x": "Un ritmo de envejecimiento biológico más rápido, medido en sangre con DunedinPACE, se asoció con 27 % más de riesgo de demencia en 2.264 personas de Framingham. Sugden et al., Neurology, 2022. doi.org/10.1212/WNL.0000000000200898",
+   "publicado": {}
+  },
+  {
+   "numero": 28,
+   "tema": "Neuropsiquiatría",
+   "titulo": "Soledad y demencia",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/028.mp4",
+   "copy": "¿Es posible que la soledad sea un factor de riesgo para la salud del cerebro, más allá del aislamiento? Martina Luchetti y su equipo, de la Universidad Estatal de Florida, reunieron 21 muestras longitudinales con 608.561 personas.\n\nQuienes se sentían solos tuvieron un 31 % más de riesgo de demencia por cualquier causa, y la asociación se mantuvo aun cuando se consideraron la depresión y el aislamiento social. Los estudios fueron heterogéneos en la forma de medir la soledad, y al tratarse de datos observacionales no puede afirmarse una relación causal.\n\nEs decir, el modo en que nos sentimos con los demás también formaría parte de la salud cerebral.\n\nFuente: Luchetti M, et al. Nature Mental Health, 2024; 2: 1350-1361. doi.org/10.1038/s44220-024-00328-9\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #saludmental",
+   "x": "Un metaanálisis con 608.561 personas encontró que sentirse solo se asocia con 31 % más de riesgo de demencia, aun considerando la depresión y el aislamiento social. Luchetti et al., Nature Mental Health, 2024. doi.org/10.1038/s44220-024-00328-9",
+   "publicado": {}
+  },
+  {
+   "numero": 29,
+   "tema": "Salud cerebral",
+   "titulo": "Presión arterial y cognición",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/029.mp4",
+   "copy": "¿Es posible que un control más estricto de la presión arterial proteja la cognición? El ensayo SPRINT MIND asignó a 9.361 adultos hipertensos de 50 años o más a una meta de presión sistólica menor de 120 o menor de 140 milímetros de mercurio.\n\nEl control intensivo redujo un 19 % el riesgo de deterioro cognitivo leve, mientras que la reducción de la demencia probable, del 17 %, no alcanzó significación estadística, en parte porque el ensayo se interrumpió antes de lo previsto por su beneficio cardiovascular. La meta de presión adecuada para cada persona debe definirla su médico, puesto que el tratamiento intensivo no es apropiado para todos.\n\nEs decir, lo que protege al corazón y a las arterias también protegería al cerebro.\n\nFuente: SPRINT MIND Investigators. JAMA, 2019; 321: 553-561. doi.org/10.1001/jama.2018.21442\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #saludcerebral #hipertension",
+   "x": "En 9.361 adultos hipertensos, llevar la presión sistólica por debajo de 120 redujo un 19 % el deterioro cognitivo leve. El efecto sobre la demencia no fue concluyente. SPRINT MIND, JAMA, 2019. doi.org/10.1001/jama.2018.21442",
+   "publicado": {}
+  },
+  {
+   "numero": 30,
+   "tema": "Envejecimiento exitoso",
+   "titulo": "La corteza de los superancianos",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/030.mp4",
+   "copy": "¿Es posible que la memoria excepcional de algunos ancianos tenga una base anatómica? Investigadores de la Universidad Northwestern, en Chicago, siguieron con resonancia magnética a personas de 80 años o más cuya memoria era comparable a la de adultos de mediana edad, y a pares de la misma edad con memoria promedio.\n\nA lo largo de 18 meses, los llamados superancianos perdieron 1,06 % de volumen cortical por año, frente a 2,24 % en el grupo de comparación. Se trata de un estudio pequeño, que describe una asociación y no permite saber si esos cerebros resisten mejor por su biología, por su historia de vida o por ambas razones.\n\nEs decir, la atrofia cerebral no avanzaría al mismo ritmo en todas las personas mayores.\n\nFuente: Cook AH, et al. JAMA, 2017; 317: 1373-1375. doi.org/10.1001/jama.2017.0627\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #envejecimiento",
+   "x": "Los superancianos, personas de más de 80 años con memoria excepcional, perdieron 1,06 % de corteza cerebral por año frente a 2,24 % de sus pares. Estudio pequeño de la Universidad Northwestern. JAMA, 2017. doi.org/10.1001/jama.2017.0627",
+   "publicado": {}
+  },
+  {
+   "numero": 31,
+   "tema": "Alzheimer",
+   "titulo": "Un análisis de sangre",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/031.mp4",
+   "copy": "¿Es posible detectar la enfermedad de Alzheimer con una muestra de sangre? Sebastian Palmqvist y su equipo, de la Universidad de Lund, evaluaron a 1.213 pacientes que consultaban por síntomas cognitivos en Suecia, tanto en atención primaria como en centros especializados.\n\nUn análisis que combina la proteína tau fosforilada 217 con el cociente de amiloide en plasma alcanzó una exactitud de entre 88 y 92 %, en tanto que con el examen clínico habitual los médicos de atención primaria acertaron en el 61 % de los casos y los especialistas en el 73 %. El estudio incluyó solo a personas con síntomas, de modo que sus resultados no se aplican al control de personas sanas.\n\nEs decir, el diagnóstico biológico del Alzheimer podría acercarse al consultorio general, siempre dentro de una evaluación médica completa.\n\nFuente: Palmqvist S, et al. JAMA, 2024; 332: 1245-1257. doi.org/10.1001/jama.2024.13855\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #alzheimer",
+   "x": "En 1.213 pacientes con síntomas cognitivos, un análisis de sangre identificó el Alzheimer con cerca de 90 % de exactitud, frente a 61 % del examen clínico en atención primaria. Palmqvist et al., JAMA, 2024. doi.org/10.1001/jama.2024.13855",
+   "publicado": {}
+  },
+  {
+   "numero": 32,
+   "tema": "Neurología cognitiva",
+   "titulo": "Conciencia sin respuesta",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/032.mp4",
+   "copy": "¿Es posible que exista conciencia en una persona que no puede dar ninguna señal de ella? Adrian Owen y su equipo, de la Universidad de Cambridge, estudiaron con resonancia magnética funcional a una paciente que cumplía los criterios clínicos de estado vegetativo.\n\nCuando le pidieron que imaginara jugar al tenis y luego recorrer su casa, activó las mismas áreas cerebrales que los voluntarios sanos. En 2010 el mismo grupo evaluó a 54 pacientes con trastornos de la conciencia y encontró esa capacidad en cinco de ellos, lo cual muestra que el fenómeno es infrecuente pero real.\n\nEs decir, la ausencia de respuesta visible no siempre equivale a la ausencia de conciencia, y esa distinción tiene consecuencias clínicas y éticas profundas.\n\nFuente: Owen AM, et al. Science, 2006; 313: 1402. doi.org/10.1126/science.1130197\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #conciencia #neurologia",
+   "x": "A una paciente en estado vegetativo le pidieron que imaginara jugar al tenis. Su cerebro respondió como el de una persona sana. En un estudio posterior, 5 de 54 pacientes lo lograron. Owen et al., Science, 2006. doi.org/10.1126/science.1130197",
+   "publicado": {}
+  },
+  {
+   "numero": 33,
+   "tema": "Memoria",
+   "titulo": "Recordar para aprender",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/033.mp4",
+   "copy": "¿Es posible que ponerse a prueba enseñe más que repasar? Jeffrey Karpicke y Henry Roediger, de la Universidad Washington en San Luis, hicieron que estudiantes universitarios aprendieran vocabulario de un idioma extranjero bajo distintas condiciones de estudio y de evaluación.\n\nUna vez que una palabra había sido aprendida, seguir estudiándola no mejoró el recuerdo a largo plazo, mientras que seguir evocándola produjo un gran efecto positivo. Los propios estudiantes no supieron anticipar cuánto iban a recordar, lo cual sugiere que solemos confiar en métodos de estudio poco eficaces.\n\nEs decir, evocar un recuerdo no es solo comprobar lo aprendido, sino también una manera de fijarlo.\n\nFuente: Karpicke JD, Roediger HL. Science, 2008; 319: 966-968. doi.org/10.1126/science.1152408\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #memoria #aprendizaje",
+   "x": "Releer lo ya aprendido no mejoró el recuerdo a largo plazo. Intentar recordarlo una y otra vez, sí. Y los estudiantes no supieron anticiparlo. Karpicke y Roediger, Science, 2008. doi.org/10.1126/science.1152408",
+   "publicado": {}
+  },
+  {
+   "numero": 34,
+   "tema": "Tiempo y conducta",
+   "titulo": "Saber esperar",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/034.mp4",
+   "copy": "¿Es posible que la capacidad de postergar una recompensa en la infancia anticipe la vida adulta? Walter Mischel y su equipo ofrecieron a niños de cuatro años una golosina inmediata o una recompensa mayor si lograban esperar, y encontraron que quienes esperaron más tiempo fueron, en la adolescencia, más competentes en lo académico y en lo social.\n\nEn 2018 una réplica más amplia, publicada en Psychological Science, halló una asociación de la mitad del tamaño original, que además se redujo en dos tercios al considerar el entorno familiar y la capacidad cognitiva temprana.\n\nEs decir, el autocontrol sería menos un rasgo fijo que una habilidad moldeada por las circunstancias, y la ciencia también avanza cuando revisa sus propios hallazgos.\n\nFuente: Mischel W, et al. Science, 1989; 244: 933-938. doi.org/10.1126/science.2658056\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #conducta",
+   "x": "El famoso test de la golosina mostró que los niños que sabían esperar rendían mejor años después. Una réplica de 2018 halló un efecto mucho menor, muy ligado al entorno familiar. Mischel et al., Science, 1989. doi.org/10.1126/science.2658056",
+   "publicado": {}
+  },
+  {
+   "numero": 35,
+   "tema": "Cronobiología y sueño",
+   "titulo": "El reloj de 24,18 horas",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/035.mp4",
+   "copy": "¿Es posible medir con precisión el ritmo propio del reloj biológico humano? Charles Czeisler y su equipo, de la Universidad de Harvard, estudiaron a adultos jóvenes y mayores que vivieron bajo condiciones de luz cuidadosamente controladas, y midieron sus ritmos de melatonina, de temperatura corporal y de cortisol.\n\nEl período del marcapasos circadiano resultó de 24,18 horas en promedio, con muy poca variación entre personas y sin diferencias entre jóvenes y mayores. Antes se creía que el ciclo era de unas 25 horas y que se acortaba con la edad, cifras que estaban distorsionadas por la exposición a la luz durante los experimentos.\n\nEs decir, el reloj interno se atrasa apenas unos minutos por día, y es la luz, sobre todo la de la mañana, la que lo vuelve a poner en hora.\n\nFuente: Czeisler CA, et al. Science, 1999; 284: 2177-2181. doi.org/10.1126/science.284.5423.2177\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #cronobiologia #sueño",
+   "x": "El reloj biológico humano tiene un período de 24,18 horas, igual en jóvenes y en mayores. No de 25, como se creía. La luz lo corrige cada día. Czeisler et al., Science, 1999. doi.org/10.1126/science.284.5423.2177",
+   "publicado": {}
+  },
+  {
+   "numero": 36,
+   "tema": "Edad biológica",
+   "titulo": "Envejecer a los treinta",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/036.mp4",
+   "copy": "¿Es posible medir el envejecimiento en personas que todavía son jóvenes? Daniel Belsky y su equipo, de la Universidad de Duke, siguieron a 954 personas nacidas el mismo año en Dunedin, Nueva Zelanda, y midieron en tres momentos, entre la tercera y la cuarta década de la vida, el deterioro coordinado de varios sistemas del organismo.\n\nAun teniendo la misma edad cronológica, los participantes diferían en su ritmo de envejecimiento biológico, y quienes envejecían más rápido ya mostraban menor rendimiento físico y cognitivo, referían peor salud y aparentaban más edad.\n\nEs decir, el envejecimiento no comenzaría en la vejez, sino que podría medirse décadas antes, que es cuando la prevención tendría más sentido.\n\nFuente: Belsky DW, et al. PNAS, 2015; 112: E4104-E4110. doi.org/10.1073/pnas.1506264112\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #edadbiologica #envejecimiento",
+   "x": "En 954 personas nacidas el mismo año, el ritmo de envejecimiento biológico ya difería antes de los 40. Quienes envejecían más rápido rendían menos en lo físico y en lo cognitivo. Belsky et al., PNAS, 2015. doi.org/10.1073/pnas.1506264112",
+   "publicado": {}
+  },
+  {
+   "numero": 37,
+   "tema": "Neuropsiquiatría",
+   "titulo": "Ejercicio y depresión",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/037.mp4",
+   "copy": "¿Es posible que el movimiento forme parte del tratamiento de la depresión? Michael Noetel y su equipo, de la Universidad de Queensland, reunieron 218 ensayos aleatorizados con 14.170 participantes y compararon distintas modalidades de ejercicio con los tratamientos habituales.\n\nCaminar o trotar, el yoga y el entrenamiento de fuerza mostraron reducciones moderadas de los síntomas, con un efecto proporcional a la intensidad indicada. La confianza en la evidencia fue baja, dado que casi todos los ensayos tenían riesgo de sesgo, y los autores proponen considerar el ejercicio junto con la psicoterapia y los antidepresivos, y no en reemplazo de ellos.\n\nEs decir, el cuerpo en movimiento sería también una vía de acceso al estado de ánimo. Ante síntomas de depresión, la consulta con un profesional es siempre el primer paso.\n\nFuente: Noetel M, et al. BMJ, 2024; 384: e075847. doi.org/10.1136/bmj-2023-075847\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #saludmental #depresion",
+   "x": "Un metaanálisis de 218 ensayos y 14.170 personas halló que caminar o trotar, el yoga y la fuerza reducen de modo moderado los síntomas depresivos. Evidencia de baja certeza, complementaria al tratamiento. BMJ, 2024. doi.org/10.1136/bmj-2023-075847",
+   "publicado": {}
+  },
+  {
+   "numero": 38,
+   "tema": "Salud cerebral",
+   "titulo": "Audición y cognición",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/038.mp4",
+   "copy": "¿Es posible que los audífonos enlentezcan el deterioro cognitivo en los adultos mayores? Frank Lin y su equipo, de la Universidad Johns Hopkins, asignaron al azar a 977 personas de 70 a 84 años con hipoacusia no tratada a una intervención auditiva o a un programa de educación para la salud.\n\nA los tres años, en el conjunto de los participantes no hubo diferencias entre los dos grupos, y ese es el resultado principal del ensayo. Sin embargo, un análisis previsto de antemano mostró que el efecto era distinto en el subgrupo con más factores de riesgo, en el cual la intervención auditiva sí pareció reducir el deterioro.\n\nEs decir, tratar la audición beneficiaría a la cognición sobre todo en quienes más lo necesitan, además de mejorar la comunicación y la vida social en todos los casos.\n\nFuente: Lin FR, et al. The Lancet, 2023; 402: 786-797. doi.org/10.1016/S0140-6736(23)01406-X\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #saludcerebral #audicion",
+   "x": "El ensayo ACHIEVE, con 977 adultos mayores con hipoacusia, no halló diferencias cognitivas globales a tres años con audífonos, aunque sí un posible beneficio en el subgrupo de mayor riesgo. The Lancet, 2023. doi.org/10.1016/S0140-6736(23)01406-X",
+   "publicado": {}
+  },
+  {
+   "numero": 39,
+   "tema": "Envejecimiento exitoso",
+   "titulo": "La actividad cognitiva",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/039.mp4",
+   "copy": "¿Es posible que una vida mental activa reduzca el riesgo de enfermedad de Alzheimer? Robert Wilson y su equipo, de la Universidad Rush de Chicago, siguieron durante 4,5 años en promedio a 801 religiosas, sacerdotes y hermanos mayores que no tenían demencia al comenzar el estudio.\n\nCada punto adicional en una escala de actividad cognitiva, que registraba la frecuencia de actividades como leer el diario, se asoció con un 33 % menos de riesgo de desarrollar Alzheimer. Se trata de una asociación observacional, ya que una menor actividad también podría ser una manifestación muy temprana de la enfermedad, aunque el resultado se mantuvo al excluir a quienes ya tenían fallas de memoria.\n\nEs decir, el uso sostenido de la mente formaría parte de la reserva cognitiva.\n\nFuente: Wilson RS, et al. JAMA, 2002; 287: 742-748. doi.org/10.1001/jama.287.6.742\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #envejecimiento #reservacognitiva",
+   "x": "En 801 personas mayores seguidas 4,5 años, una mayor frecuencia de actividades cognitivas como la lectura se asoció con 33 % menos de riesgo de Alzheimer. Asociación, no causalidad. Wilson et al., JAMA, 2002. doi.org/10.1001/jama.287.6.742",
+   "publicado": {}
+  },
+  {
+   "numero": 40,
+   "tema": "Cronobiología y sueño",
+   "titulo": "Dormir poco en la mediana edad",
+   "video": "https://raw.githubusercontent.com/Cerebro-y-evidencia/cerebro-y-evidencia-reels/main/reels/040.mp4",
+   "copy": "¿Es posible que el sueño de la mediana edad se relacione con el cerebro de la vejez? Séverine Sabia y su equipo, del Inserm y la Universidad de París, siguieron durante 25 años a 7.959 participantes del estudio británico Whitehall II, entre quienes se registraron 521 casos de demencia.\n\nDormir seis horas o menos a los 50 y a los 60 años se asoció con mayor riesgo de demencia que dormir siete, y quienes durmieron poco de manera persistente tuvieron un 30 % más de riesgo, con independencia de factores sociales, de conducta, cardiometabólicos y de salud mental. Al ser un estudio observacional, no demuestra que dormir más horas prevenga la enfermedad.\n\nEs decir, el descanso de hoy podría estar vinculado con la memoria de las próximas décadas.\n\nFuente: Sabia S, et al. Nature Communications, 2021; 12: 2289. doi.org/10.1038/s41467-021-22354-2\n\nDivulgación científica. No reemplaza la consulta médica.\n\n#neurociencia #cerebro #evidenciacientifica #divulgacioncientifica #sueño #saludcerebral",
+   "x": "En 7.959 personas seguidas 25 años, dormir seis horas o menos de manera persistente desde los 50 se asoció con 30 % más de riesgo de demencia. Estudio observacional. Sabia et al., Nat Commun, 2021. doi.org/10.1038/s41467-021-22354-2",
+   "publicado": {}
+  }
+ ]
+}
